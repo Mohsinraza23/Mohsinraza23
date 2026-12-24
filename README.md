@@ -1,24 +1,23 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0f0c29,40:302b63,100:24243e&text=Mohsin%20Raza&fontSize=70&fontAlignY=38&fontColor=ffffff&desc=🤖%20Agentic%20AI%20Engineer%20%20•%20%20💻%20Full%20Stack%20Developer%20%20•%20%20🎓%20AI%20Educator&descAlignY=57&descSize=16&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0f0c29,40:302b63,100:24243e&text=Mohsin%20Raza&fontSize=70&fontAlignY=36&fontColor=ffffff&desc=Forward%20Deployed%20Engineer%20%20%E2%80%A2%20%20Agentic%20AI%20Engineer%20%20%E2%80%A2%20%20AI%20Security&descAlignY=56&descSize=18&animation=fadeIn" alt="Mohsin Raza: Forward Deployed Engineer, Agentic AI Engineer, AI Security" width="100%"/>
 </div>
-
-<br/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=Building+Agentic+AI+Systems+that+Think...;Crafting+Full+Stack+Apps+that+Scale...;Automating+Real-World+Workflows+with+LLMs...;PIAIC+%7C+GIAIC+%7C+NED+BSCS+%7C+Karachi+%F0%9F%87%B5%F0%9F%87%B0)](https://git.io/typing-svg)
+[![What I do](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=Turning+Business+Problems+into+AI+Systems;Building+Secure+Multi-Tenant+MCP+Servers;Defending+AI+Agents+from+Prompt+Injection;Teaching+AI+and+Coding+in+Urdu)](https://github.com/Mohsinraza23)
 
 </div>
 
-<br/>
-
 <div align="center">
+
+[![Website](https://img.shields.io/badge/Website-codewithmohsin.xyz-7B2FBE?style=for-the-badge&labelColor=1a1a2e)](https://www.codewithmohsin.xyz/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohsin_Raza-0A66C2?style=for-the-badge&labelColor=1a1a2e)](https://www.linkedin.com/in/mohsin-raza-a514392b6/)
+[![YouTube](https://img.shields.io/badge/YouTube-Code_with_Mohsin-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1a1a2e)](https://www.youtube.com/@CodewithMohsin1)
+[![Email](https://img.shields.io/badge/Email-Hire_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:mohsinraza2248@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mohsinraza23&label=Profile+Views&color=7B2FBE&style=for-the-badge)
-&nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/mohsinraza23?label=Followers&style=for-the-badge&color=A855F7&labelColor=1a1a2e)](https://github.com/Mohsinraza23)
-&nbsp;
-[![Stars](https://img.shields.io/github/stars/mohsinraza23?label=Stars&style=for-the-badge&color=A855F7&labelColor=1a1a2e)](https://github.com/Mohsinraza23)
+[![GitHub followers](https://img.shields.io/github/followers/mohsinraza23?label=Followers&style=for-the-badge&color=A855F7&labelColor=1a1a2e)](https://github.com/Mohsinraza23?tab=followers)
+[![Stars](https://img.shields.io/github/stars/mohsinraza23?label=Stars&style=for-the-badge&color=A855F7&labelColor=1a1a2e)](https://github.com/Mohsinraza23?tab=repositories)
 
 </div>
 
@@ -26,19 +25,16 @@
 
 ## 🧠 About Me
 
-<img align="right" alt="AI Coding" width="360" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+<img align="right" alt="Developer working at a desk" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
-### Hi, I'm Mohsin Raza!
+I'm a **Forward Deployed Engineer** and **Agentic AI Engineer** from **Karachi, Pakistan**. I start with the business problem, build the AI system that solves it, secure it, and put it into production.
 
-A passionate **Agentic AI Engineer** and **Full Stack Developer** from **Karachi, Pakistan**
-
-- **BSCS Graduate** from **NED University** — **PIAIC** — **GIAIC** — Karachi, Pakistan
-- Specializing in **Autonomous AI Agents** and **LLM-powered Applications**
-- Building with **MCP**, **LangChain**, **Claude API**, **Next.js 15**
-- Turning complex AI ideas into **real production-grade systems**
-- Sharing knowledge on **YouTube** — *Code with Mohsin*
-- Based in **Karachi** — Open to **remote collaborations worldwide**
-- Reach me at **mohsinraza2248@gmail.com**
+- 🚀 **Forward deployed:** from discovery to a deployed AI system
+- 🤖 **Agentic AI:** agents, MCP servers and MCP Apps for Claude and ChatGPT
+- 🛡️ **AI security:** threat modelling, tenant isolation and prompt injection defence
+- 🏢 **Founder** of Nyrvex AI
+- 🎥 **Educator:** *Code with Mohsin* on YouTube, in Urdu
+- 🌍 Open to **remote work worldwide**
 
 > *"I don't just write code — I build minds"*
 
@@ -46,204 +42,206 @@ A passionate **Agentic AI Engineer** and **Full Stack Developer** from **Karachi
 
 ---
 
-## Education & Community
+## 🚀 Forward Deployed Engineering
 
-<div align="center">
+```mermaid
+flowchart LR
+    A[🔍 Discover<br/>the real problem] --> B[🧩 Design<br/>data, tools, roles]
+    B --> C[🤖 Build<br/>agents and MCP]
+    C --> D[🛡️ Secure<br/>threat model, tests]
+    D --> E[☁️ Deploy<br/>CI, staging, production]
+    E --> F[📈 Improve<br/>evals and feedback]
+    F --> A
+```
 
-| Institution | Program | Location |
-|:---:|:---:|:---:|
-| **NED University** | BSCS — Bachelor of Science in Computer Science | Karachi, Pakistan |
-| **PIAIC** | Presidential Initiative for AI & Computing | Karachi, Pakistan |
-| **GIAIC** | Governor's Initiative for AI & Computing | Karachi, Pakistan |
+**Case study: [Stockroom Inventory](https://github.com/Mohsinraza23/learn-mcp/tree/main/step-21-capstone-mcp-app)**, a multi-tenant inventory and purchasing app that runs inside Claude and ChatGPT. It is my capstone for Panaversity's MCP bootcamp.
 
-</div>
+| Stage | What I built |
+|:---|:---|
+| **Problem** | Small distributors track stock in spreadsheets, and purchase orders wait for a busy manager |
+| **Product** | Stock table, reorder form, purchase order card and KPI dashboard, shown right in the chat |
+| **Workflow** | Manager approval with reminders and late-delivery tracking, on Cloudflare Workflows |
+| **Release** | GitHub Actions pipeline: tests, staging, smoke test, my approval, then production |
 
 ---
 
-## Tech Arsenal
+## 🛡️ AI Cybersecurity
+
+AI agents act with real permissions, so I put the controls in the server and never rely on the prompt alone. The full write-up is in my **[MCP server threat model](https://github.com/Mohsinraza23/learn-mcp/blob/main/step-16-security-hardening/SECURITY.md)**: 13 ranked risks, each with its defence and the tests that cover it.
+
+| Threat | Defence I build |
+|:---|:---|
+| **Prompt injection** | Changes that can't be undone wait for a person's confirmation |
+| **Data leaking between companies** | PostgreSQL row-level security, with the company taken only from the verified token |
+| **Stolen or misused tokens** | Signature, issuer, audience and expiry checked on every request |
+| **Over-powerful agents** | OAuth scopes per tool, plus a role check |
+| **Abuse and runaway cost** | Rate limits per user and strict input validation |
+| **"Who did what?"** | Append-only audit log |
+
+---
+
+## 💼 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📦 Stockroom Inventory</h3>
+      <p>Multi-tenant MCP app for stock and purchase orders in Claude and ChatGPT.</p>
+      <p><b>TypeScript • MCP • Cloudflare Workers • Neon Postgres</b></p>
+      <p><a href="https://github.com/Mohsinraza23/learn-mcp/tree/main/step-21-capstone-mcp-app">View code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Employee Dashboard</h3>
+      <p>Control room for a personal AI employee: email, WhatsApp, social posts and finance, with human approval.</p>
+      <p><b>Next.js • TypeScript • MCP • Claude Code</b></p>
+      <p><a href="https://github.com/Mohsinraza23/ai-employee-dashboard">View code</a> • <a href="https://ai-employee-dashboard-nine.vercel.app/">Live demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚚 DispatchDOS</h3>
+      <p>Bulk carrier checks for freight dispatchers, using public FMCSA data, with AI-assisted search.</p>
+      <p><b>Python • Streamlit • Playwright • Groq</b></p>
+      <p><a href="https://github.com/Mohsinraza23/dispatch_Dos">View code</a> • <a href="https://dispatch-dos.vercel.app/">Website</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 Auditly</h3>
+      <p>Front end of a bank reconciliation platform for audit firms, with role-based access and an audit trail.</p>
+      <p><b>Next.js • TypeScript • Tailwind CSS</b></p>
+      <p><a href="https://github.com/Mohsinraza23/Audit-Ai">View code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 Faceless Shorts</h3>
+      <p>Open-source Claude skill that makes narrated short videos fully in code, with a free local voice.</p>
+      <p><b>JavaScript • Python • Claude Skills</b></p>
+      <p><a href="https://github.com/Mohsinraza23/faceless-shorts">View code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧭 Free AI Tools Router</h3>
+      <p>Open-source agent skill that picks the right free AI tool and hands work over when a limit runs out.</p>
+      <p><b>Agent Skills • Python</b></p>
+      <p><a href="https://github.com/Mohsinraza23/free-ai-stack">View code</a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧰 Tech Arsenal
 
 <div align="center">
 
-### AI & Agentic Systems
+### AI and Agentic Systems
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-302b63?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
 
-### Frontend Development
-![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+### AI Security
+![OAuth](https://img.shields.io/badge/OAuth_2-A855F7?style=for-the-badge)
+![Row-Level Security](https://img.shields.io/badge/Row--Level_Security-7B2FBE?style=for-the-badge)
+![Threat Modelling](https://img.shields.io/badge/Threat_Modelling-B91C1C?style=for-the-badge)
+![Prompt Injection Defence](https://img.shields.io/badge/Prompt_Injection_Defence-B91C1C?style=for-the-badge)
+![Audit Logging](https://img.shields.io/badge/Audit_Logging-302b63?style=for-the-badge)
+
+### Full Stack
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
-
-### Backend & Databases
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E5BF?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Neon](https://img.shields.io/badge/Neon_DB-00E5BF?style=for-the-badge&logo=neon&logoColor=black)
 
-### DevOps & Tools
+### Deployment
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 ---
 
-## Featured Projects
+## 🎓 Education and Teaching
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" align="center">
-        <h3>AI Resume Builder</h3>
-        <a href="https://github.com/Mohsinraza23/AI-Resume-Builder" target="_blank">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohsinraza23&repo=AI-Resume-Builder&theme=tokyonight&hide_border=true&border_radius=10" alt="AI Resume Builder" width="100%"/>
-        </a>
-        <br/><br/>
-        <p><b>Tech:</b> Next.js • OpenAI • TypeScript • Tailwind</p>
-        <p>AI-powered resume generator with smart templates and ATS optimization</p>
-        <a href="https://github.com/Mohsinraza23/AI-Resume-Builder">
-          <img src="https://img.shields.io/badge/View_Code-A855F7?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </td>
-      <td width="50%" align="center">
-        <h3>Agentic AI System</h3>
-        <a href="https://github.com/Mohsinraza23/Agentic-AI-System" target="_blank">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohsinraza23&repo=Agentic-AI-System&theme=tokyonight&hide_border=true&border_radius=10" alt="Agentic AI System" width="100%"/>
-        </a>
-        <br/><br/>
-        <p><b>Tech:</b> Python • LangChain • FastAPI • MCP</p>
-        <p>Multi-agent orchestration system with autonomous task execution</p>
-        <a href="https://github.com/Mohsinraza23/Agentic-AI-System">
-          <img src="https://img.shields.io/badge/View_Code-A855F7?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+| Where | What |
+|:---|:---|
+| **NED University**, Karachi | BSCS, Bachelor of Science in Computer Science |
+| **PIAIC** | Agentic AI Level 1 Developer, January 2026 |
+| **Panaversity** | OpenClaw with General Agents, July 2026 |
+| **GIAIC** | Governor's Initiative for AI & Computing, student and mentor |
+| **Panaversity bootcamp** | Instructor, *Put AI Workers to Work* |
 
 ---
 
-## GitHub Analytics
+## 🎥 Latest on YouTube
+
+| Video | Length |
+|:---|:---:|
+| [Build Your First MCP Server with Claude](https://www.youtube.com/watch?v=6Ys6KtjN7cA) | 59 min |
+| [Designing Good MCP Tools with Claude](https://www.youtube.com/watch?v=QslgiGtwORM) | 47 min |
+| [MCP Resources and Prompts, Deployed to Cloudflare](https://www.youtube.com/watch?v=1znAED4cCWs) | 24 min |
+| [Build an AI Voice Agent with ElevenLabs and n8n](https://www.youtube.com/watch?v=ul7vPX0tHIc) | 36 min |
+
+[![Subscribe](https://img.shields.io/badge/Subscribe-Code_with_Mohsin-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodewithMohsin1)
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohsinraza23&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&border_radius=10&rank_icon=github" alt="GitHub Stats"/>
-<img width="49%" src="https://streak-stats.demolab.com/?user=mohsinraza23&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohsinraza23&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&border_radius=10&rank_icon=github" alt="GitHub stats"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=mohsinraza23&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
 
-</div>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinraza23&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&border_radius=10" alt="Top Languages"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohsinraza23&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&border_radius=10&hide=issues&show_icons=true" alt="Extra Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinraza23&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&border_radius=10" alt="Top languages"/>
 
 </div>
 
 ---
 
-## Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohsinraza23&bg_color=1a1b27&color=A855F7&line=7B2FBE&point=ffffff&area=true&hide_border=true&custom_title=Mohsin%20Contribution%20Activity" width="98%"/>
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mohsinraza23&theme=tokyonight&no-frame=true&margin-w=10&margin-h=10&column=7" width="98%"/>
-</div>
-
----
-
-## 2026 Goals
-
-<div align="center">
+## 🎯 Roadmap
 
 | Status | Goal |
-|:---:|:---|
-| Done | Master Agentic AI and Multi-Agent Systems |
-| Done | Build MCP-integrated production apps |
-| In Progress | Contribute to 10+ open-source AI projects |
-| In Progress | Launch AI SaaS product from Karachi |
-| In Progress | Mentor 100+ GIAIC/PIAIC students |
-| Coming | Speak at a tech conference in Pakistan |
-| Coming | Build Pakistan's first open-source AI Agent framework |
-
-</div>
-
----
-
-## Latest YouTube Content
-
-<div align="center">
-
-| Video | Watch |
-|:---|:---:|
-| Building AI Agents with LangChain and MCP | [Watch](https://www.youtube.com/@CodewithMohsin1) |
-| Next.js 15 Complete Guide for Beginners | [Watch](https://www.youtube.com/@CodewithMohsin1) |
-| Full Stack AI Application Tutorial | [Watch](https://www.youtube.com/@CodewithMohsin1) |
-| Agentic AI Systems — Zero to Production | [Watch](https://www.youtube.com/@CodewithMohsin1) |
-
-<br/>
-
-[![Subscribe](https://img.shields.io/badge/Subscribe_Now-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodewithMohsin1)
-
-</div>
+|:---|:---|
+| ✅ Done | Master agentic AI and multi-agent systems |
+| ✅ Done | Deploy a multi-tenant MCP app to production |
+| 🔄 In progress | Prepare for the Claude Certified Developer: Foundations exam (CCDV-F) |
+| 🔄 In progress | Contribute to 10+ open-source AI projects |
+| 🔄 In progress | Launch an AI SaaS product from Karachi |
+| 🔄 In progress | Mentor 100+ GIAIC and PIAIC students |
+| 🔜 Next | Speak at a tech conference in Pakistan |
+| 🔜 Next | Build Pakistan's first open-source AI agent framework |
 
 ---
 
-## Connect With Me
+## 🤝 Let's Work Together
 
 <div align="center">
 
-**Karachi, Pakistan — Open to remote collaboration worldwide**
+**Have a business problem that AI should be solving? Let's talk.**
 
-<br/>
+[![Email](https://img.shields.io/badge/Email-mohsinraza2248@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohsinraza2248@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohsin-raza-a514392b6/)
 
-[![Links Hub](https://img.shields.io/badge/All_My_Links-codewithmohsin-7B2FBE?style=for-the-badge&labelColor=0f0c29)](https://codewithmohsin-links.vercel.app/)
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Mohsinraza23-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22)](https://github.com/Mohsinraza23)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohsin_Raza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohsin-raza-a514392b6/)
-&nbsp;
-[![YouTube](https://img.shields.io/badge/YouTube-CodewithMohsin-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodewithMohsin1)
-
-<br/>
-
+[![X](https://img.shields.io/badge/X-raza75828-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/raza75828)
 [![Instagram](https://img.shields.io/badge/Instagram-mohsinraza3541-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mohsinraza3541/)
-&nbsp;
 [![Facebook](https://img.shields.io/badge/Facebook-Mohsin_Raza-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/mohsin.raza.166438)
-&nbsp;
-[![X](https://img.shields.io/badge/X_Twitter-raza75828-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/raza75828)
-&nbsp;
-[![Email](https://img.shields.io/badge/Gmail-mohsinraza2248-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohsinraza2248@gmail.com)
 
-</div>
-
----
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0f0c29,50:302b63,100:24243e&text=Thanks%20for%20visiting!%20Drop%20a%20star%20if%20you%20like%20my%20work!&fontSize=15&fontColor=A855F7&fontAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f0c29,50:302b63,100:24243e" alt="" width="100%"/>
 
 </div>
