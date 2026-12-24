@@ -1,86 +1,40 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0f0c29,40:302b63,100:24243e&text=Mohsin%20Raza&fontSize=70&fontAlignY=36&fontColor=ffffff&desc=Forward%20Deployed%20Engineer%20%20%E2%80%A2%20%20Agentic%20AI%20Engineer%20%20%E2%80%A2%20%20AI%20Security&descAlignY=56&descSize=18&animation=fadeIn" alt="Mohsin Raza: Forward Deployed Engineer, Agentic AI Engineer, AI Security" width="100%"/>
-</div>
+<p><img src="assets/hero.svg" alt="Mohsin Raza. Forward Deployed Engineer. Agentic AI and AI security, from Karachi." width="100%"/></p>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.codewithmohsin.xyz/"><b>Website</b></a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/mohsin-raza-a514392b6/"><b>LinkedIn</b></a> &nbsp;|&nbsp;
+  <a href="https://www.youtube.com/@CodewithMohsin1"><b>YouTube</b></a> &nbsp;|&nbsp;
+  <a href="mailto:mohsinraza2248@gmail.com"><b>Email me</b></a>
+</p>
 
-[![What I do](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2500&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=Turning+Business+Problems+into+AI+Systems;Building+Secure+Multi-Tenant+MCP+Servers;Defending+AI+Agents+from+Prompt+Injection;Teaching+AI+and+Coding+in+Urdu)](https://github.com/Mohsinraza23)
-
-</div>
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/Website-codewithmohsin.xyz-7B2FBE?style=for-the-badge&labelColor=1a1a2e)](https://www.codewithmohsin.xyz/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohsin_Raza-0A66C2?style=for-the-badge&labelColor=1a1a2e)](https://www.linkedin.com/in/mohsin-raza-a514392b6/)
-[![YouTube](https://img.shields.io/badge/YouTube-Code_with_Mohsin-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1a1a2e)](https://www.youtube.com/@CodewithMohsin1)
-[![Email](https://img.shields.io/badge/Email-Hire_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e)](mailto:mohsinraza2248@gmail.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=mohsinraza23&label=Profile+Views&color=7B2FBE&style=for-the-badge)
-[![GitHub followers](https://img.shields.io/github/followers/mohsinraza23?label=Followers&style=for-the-badge&color=A855F7&labelColor=1a1a2e)](https://github.com/Mohsinraza23?tab=followers)
-[![Stars](https://img.shields.io/github/stars/mohsinraza23?label=Stars&style=for-the-badge&color=A855F7&labelColor=1a1a2e)](https://github.com/Mohsinraza23?tab=repositories)
-
-</div>
-
----
-
-## 🧠 About Me
-
-<img align="right" alt="Developer working at a desk" width="340" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
-
-I'm a **Forward Deployed Engineer** and **Agentic AI Engineer** from **Karachi, Pakistan**. I start with the business problem, build the AI system that solves it, secure it, and put it into production.
-
-- 🚀 **Forward deployed:** from discovery to a deployed AI system
-- 🤖 **Agentic AI:** agents, MCP servers and MCP Apps for Claude and ChatGPT
-- 🛡️ **AI security:** threat modelling, tenant isolation and prompt injection defence
-- 🏢 **Founder** of Nyrvex AI
-- 🎥 **Educator:** *Code with Mohsin* on YouTube, in Urdu
-- 🌍 Open to **remote work worldwide**
+I start with the business problem, build the AI system that solves it, secure it, and put it into production. I'm the founder of Nyrvex AI, I teach AI and coding in Urdu on *Code with Mohsin*, and I'm open to **remote work worldwide**.
 
 > *"I don't just write code — I build minds"*
 
-<br clear="right"/>
+## How I work
 
----
+<p><img src="assets/route.svg" alt="A painted truck drives a loop of six stops: discover, design, build, secure, deploy, improve." width="100%"/></p>
 
-## 🚀 Forward Deployed Engineering
+The stops come from **[Stockroom Inventory](https://github.com/Mohsinraza23/learn-mcp/tree/main/step-21-capstone-mcp-app)**, my capstone for Panaversity's MCP bootcamp. It is a multi-tenant inventory and purchasing app that runs inside Claude and ChatGPT. These are real screens from it:
 
-```mermaid
-flowchart LR
-    A[🔍 Discover<br/>the real problem] --> B[🧩 Design<br/>data, tools, roles]
-    B --> C[🤖 Build<br/>agents and MCP]
-    C --> D[🛡️ Secure<br/>threat model, tests]
-    D --> E[☁️ Deploy<br/>CI, staging, production]
-    E --> F[📈 Improve<br/>evals and feedback]
-    F --> A
-```
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screen-dashboard.png" alt="Stockroom dashboard inside Claude: stock value, low stock and the items to reorder" width="100%"/></td>
+    <td width="50%"><img src="assets/screen-reorder.png" alt="Reorder form inside Claude, with suggested quantities for each product" width="100%"/></td>
+  </tr>
+  <tr>
+    <td>Ask how the stockroom is doing, get a dashboard</td>
+    <td>Ask to reorder, get a form with quantities filled in</td>
+  </tr>
+</table>
 
-**Case study: [Stockroom Inventory](https://github.com/Mohsinraza23/learn-mcp/tree/main/step-21-capstone-mcp-app)**, a multi-tenant inventory and purchasing app that runs inside Claude and ChatGPT. It is my capstone for Panaversity's MCP bootcamp.
+## How I secure AI agents
 
-| Stage | What I built |
-|:---|:---|
-| **Problem** | Small distributors track stock in spreadsheets, and purchase orders wait for a busy manager |
-| **Product** | Stock table, reorder form, purchase order card and KPI dashboard, shown right in the chat |
-| **Workflow** | Manager approval with reminders and late-delivery tracking, on Cloudflare Workflows |
-| **Release** | GitHub Actions pipeline: tests, staging, smoke test, my approval, then production |
+<p><img src="assets/gates.svg" alt="Every request passes token, scope and role checks. A normal question reaches only your own company's data. A hidden instruction to cancel all orders is held until a person confirms." width="100%"/></p>
 
----
+AI agents act with real permissions, so I put the controls in the server and never rely on the prompt alone. My **[MCP server threat model](https://github.com/Mohsinraza23/learn-mcp/blob/main/step-16-security-hardening/SECURITY.md)** ranks 13 risks, each with its defence and the tests that cover it.
 
-## 🛡️ AI Cybersecurity
-
-AI agents act with real permissions, so I put the controls in the server and never rely on the prompt alone. The full write-up is in my **[MCP server threat model](https://github.com/Mohsinraza23/learn-mcp/blob/main/step-16-security-hardening/SECURITY.md)**: 13 ranked risks, each with its defence and the tests that cover it.
-
-| Threat | Defence I build |
-|:---|:---|
-| **Prompt injection** | Changes that can't be undone wait for a person's confirmation |
-| **Data leaking between companies** | PostgreSQL row-level security, with the company taken only from the verified token |
-| **Stolen or misused tokens** | Signature, issuer, audience and expiry checked on every request |
-| **Over-powerful agents** | OAuth scopes per tool, plus a role check |
-| **Abuse and runaway cost** | Rate limits per user and strict input validation |
-| **"Who did what?"** | Append-only audit log |
-
----
-
-## 💼 Featured Projects
+## Projects
 
 <table>
   <tr>
@@ -127,56 +81,17 @@ AI agents act with real permissions, so I put the controls in the server and nev
   </tr>
 </table>
 
----
+## Tools I use
 
-## 🧰 Tech Arsenal
+| Area | Tools |
+|:---|:---|
+| **AI and agents** | Python, Model Context Protocol, Claude, OpenAI, LangChain, LlamaIndex, Hugging Face, Pinecone |
+| **AI security** | OAuth scopes, row-level security, threat modelling, prompt injection defence, audit logs |
+| **Full stack** | TypeScript, Next.js, React, Tailwind CSS, shadcn/ui, FastAPI, Node.js, Express |
+| **Data** | PostgreSQL, Neon, Supabase, MongoDB |
+| **Deployment** | Cloudflare Workers, Docker, Kubernetes, GitHub Actions, Vercel |
 
-<div align="center">
-
-### AI and Agentic Systems
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-302b63?style=for-the-badge)
-![Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
-
-### AI Security
-![OAuth](https://img.shields.io/badge/OAuth_2-A855F7?style=for-the-badge)
-![Row-Level Security](https://img.shields.io/badge/Row--Level_Security-7B2FBE?style=for-the-badge)
-![Threat Modelling](https://img.shields.io/badge/Threat_Modelling-B91C1C?style=for-the-badge)
-![Prompt Injection Defence](https://img.shields.io/badge/Prompt_Injection_Defence-B91C1C?style=for-the-badge)
-![Audit Logging](https://img.shields.io/badge/Audit_Logging-302b63?style=for-the-badge)
-
-### Full Stack
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Neon](https://img.shields.io/badge/Neon-00E5BF?style=for-the-badge)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### Deployment
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
----
-
-## 🎓 Education and Teaching
+## Education and Teaching
 
 | Where | What |
 |:---|:---|
@@ -186,9 +101,7 @@ AI agents act with real permissions, so I put the controls in the server and nev
 | **GIAIC** | Governor's Initiative for AI & Computing, student and mentor |
 | **Panaversity bootcamp** | Instructor, *Put AI Workers to Work* |
 
----
-
-## 🎥 Latest on YouTube
+## Watch me build
 
 | Video | Length |
 |:---|:---:|
@@ -197,24 +110,9 @@ AI agents act with real permissions, so I put the controls in the server and nev
 | [MCP Resources and Prompts, Deployed to Cloudflare](https://www.youtube.com/watch?v=1znAED4cCWs) | 24 min |
 | [Build an AI Voice Agent with ElevenLabs and n8n](https://www.youtube.com/watch?v=ul7vPX0tHIc) | 36 min |
 
-[![Subscribe](https://img.shields.io/badge/Subscribe-Code_with_Mohsin-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodewithMohsin1)
+**[Subscribe to Code with Mohsin](https://www.youtube.com/@CodewithMohsin1)**
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohsinraza23&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&border_radius=10&rank_icon=github" alt="GitHub stats"/>
-<img width="49%" src="https://streak-stats.demolab.com/?user=mohsinraza23&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinraza23&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&border_radius=10" alt="Top languages"/>
-
-</div>
-
----
-
-## 🎯 Roadmap
+## Where I'm heading
 
 | Status | Goal |
 |:---|:---|
@@ -227,21 +125,9 @@ AI agents act with real permissions, so I put the controls in the server and nev
 | 🔜 Next | Speak at a tech conference in Pakistan |
 | 🔜 Next | Build Pakistan's first open-source AI agent framework |
 
----
+## Have a problem AI should be solving?
 
-## 🤝 Let's Work Together
+Tell me about it: **[mohsinraza2248@gmail.com](mailto:mohsinraza2248@gmail.com)** or **[LinkedIn](https://www.linkedin.com/in/mohsin-raza-a514392b6/)**.
+You can also find me on [X](https://x.com/raza75828), [Instagram](https://www.instagram.com/mohsinraza3541/) and [Facebook](https://www.facebook.com/mohsin.raza.166438).
 
-<div align="center">
-
-**Have a business problem that AI should be solving? Let's talk.**
-
-[![Email](https://img.shields.io/badge/Email-mohsinraza2248@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohsinraza2248@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohsin-raza-a514392b6/)
-
-[![X](https://img.shields.io/badge/X-raza75828-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/raza75828)
-[![Instagram](https://img.shields.io/badge/Instagram-mohsinraza3541-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mohsinraza3541/)
-[![Facebook](https://img.shields.io/badge/Facebook-Mohsin_Raza-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/mohsin.raza.166438)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f0c29,50:302b63,100:24243e" alt="" width="100%"/>
-
-</div>
+<p><img src="assets/footer.svg" alt="" width="100%"/></p>
